@@ -30,7 +30,7 @@ Select the the depth and resolution (format) from the dropdown menu. After click
 
 ## Region of interest
 
-To process only some part of the picture use the magnifier tool of Matlab figure window. It is recommended to drag a rectangular selection. Do not use unzooming magnifier since it is buggy. To unzoom right click the picture and set 'reset to original view'.
+To process only some part of the picture use the magnifier tool of Matlab figure window. It is recommended to drag a rectangular selection. Unfortunately, zoomed region does not have to completely correspond to your selection. Do not use unzooming magnifier since it is buggy. To unzoom right click the picture and set 'reset to original view'.
 
 ## Removing background
 
