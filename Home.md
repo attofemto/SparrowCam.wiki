@@ -22,5 +22,20 @@ entered in your Matlab shell.
 
 # User interface
 
+Some basic ways how to use the beam profiler:
 
+## Format selection
 
+Select the the depth and resolution (format) from the dropdown menu. After clicking on the desired format the window will restart and run under the new resolution.
+
+## Region of interest
+
+To process only some part of the picture use the magnifier tool of Matlab figure window. It is recommended to drag a rectangular selection. Do not use unzooming magnifier since it is buggy. To unzoom right click the picture and set 'reset to original view'.
+
+## Removing background
+
+Background can be removed by pushing _Subtract Background_ button.
+
+## Capturing (Saving)
+
+To save your measurement you can capture whole window by using the save figure function by Matlab. To save only the picture, push save button. The picture will be saved with a timestamp like a name.
